@@ -1,9 +1,7 @@
-# The concept
-
 The Pranktool stores files that describe what it should type on its simulated keyboard.
 You can edit these files and upload new ones to fit your needs.
 
-## Payloads
+# Payloads
 
 The scripts that tell the Pranktool what to type are called "payloads". They can consist of multiple files that are saved together as one "payload".
 
