@@ -59,10 +59,10 @@ Modify the contents of files here.
 
 ### Firmware Update page
 
-The Pranktool uses the ElegantOTA library for updating firmware. How to do firmware updates is descriped [here](#updating-the-firmware).
+The Pranktool uses the ElegantOTA library for updating firmware. How to do firmware updates is descriped [here](https://github.com/tommyisfunny/Pranktool-v2/wiki/Using-the-Pranktool#updating-the-firmware).
 
 | Option | Purpose |
 |----|----| 
 | Select File | Select the update file here. *Make shure to select the correct [OTA Mode](#ota-mode) first!* |
-| OTA Mode | Selects whether to update the firmware or the filesystem. *Refer to [How to Update](#updating-the-firmware) to select the right one.* |
+| OTA Mode | Selects whether to update the firmware or the filesystem. *Refer to [How to Update](https://github.com/tommyisfunny/Pranktool-v2/wiki/Using-the-Pranktool#updating-the-firmware) to select the right one.* |
 | Dark UI | Selects between darkmode and ligthmode (only on the update page). ***Keep this setting enabled to prevent damage to your eyes!*** |
