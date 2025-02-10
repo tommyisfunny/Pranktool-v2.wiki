@@ -9,7 +9,9 @@
 # Running payloads
 
 Running a payload will always try to run the script named <payload_name>.dd in the [payload's files](https://github.com/tommyisfunny/Pranktool-v2/wiki/Software-describtion#file-list), so you need to name the file accordingly for your payload to work.
+
 You can run payloads by pressing one of the [physical buttons](https://github.com/tommyisfunny/Pranktool-v2/wiki/Hardware-description#buttons) B1 - B4 on the Pranktool after you assigned a payload to this button in the [settings](https://github.com/tommyisfunny/Pranktool-v2/wiki/Software-describtion#settings).
+
 You can also run a payload from the [Available payloads list](https://github.com/tommyisfunny/Pranktool-v2/wiki/Software-describtion#available-payloads) on the [Main page](https://github.com/tommyisfunny/Pranktool-v2/wiki/Software-describtion#main-page) or from the [Payload editor](https://github.com/tommyisfunny/Pranktool-v2/wiki/Software-describtion#payload-editor).
 
 # Updating the firmware
