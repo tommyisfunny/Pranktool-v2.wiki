@@ -11,6 +11,7 @@ STRING Hello, world!
 ```
 Which opens a new text document in notepad on windows and writes "Hello, world!" into it.
 
+Refer to the [Script language description](#https://github.com/tommyisfunny/Pranktool-v2/wiki/Script-language-description) for available commands.
 
 You can [run these payloads]() by pressing a button on the Pranktool or through the website.
 You can [edit them]() in the editor.
