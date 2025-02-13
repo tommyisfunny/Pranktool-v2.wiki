@@ -6,8 +6,8 @@ It has 4 LEDs and 8 buttons:
 
 | Name | Color | Purpose |
 |----|----|----|
-| USER | Orange | Controlable by the user (Not working for unknown reason) |
-| OK | Green | Indicates that a script is running
+| USER | Orange | Controlable by the user|
+| OK | Green | Indicates that a script is running|
 | WLAN | Blue | Indicates if WLAN is active|
 | ERR | Red | Indicates an error while executing a payload |
 
