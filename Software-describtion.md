@@ -22,6 +22,7 @@ This List shows all payloads that are saved on the Pranktool. You have three opt
 |----|----|
 | Edit | Enters the [payload editor](#payload-editor). |
 | Run | Executes the payload. |
+| Clone | Creates a copy of the payload under a new name | 
 | Delete | Removes the payload from the Pranktool. Asks for confirmation. |
 
 #### New payload
