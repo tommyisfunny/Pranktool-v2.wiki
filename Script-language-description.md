@@ -40,7 +40,7 @@ Types the content of the given file. The file needs to be in the same payload as
 
 ### LED
 `LED <on|off|toggle>`
-Controlls the user LED on the Pranktool. Currently doesnt work.
+Controlls the user LED on the Pranktool.
 
 ### Standalone keys
 `<key> [<key2>, <key3>, ...]`
