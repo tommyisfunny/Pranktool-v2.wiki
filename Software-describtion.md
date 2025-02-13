@@ -17,7 +17,7 @@ The settings can be saved clicking the "*Save settings*" Button.
 
 #### Available payloads
 
-This List shows all payloads that are saved on the Pranktool. You have three options:
+This List shows all payloads that are saved on the Pranktool. You have four options:
 | Button | Action |
 |----|----|
 | Edit | Enters the [payload editor](#payload-editor). |
