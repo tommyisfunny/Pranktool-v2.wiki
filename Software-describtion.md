@@ -27,11 +27,13 @@ This List shows all payloads that are saved on the Pranktool. You have four opti
 
 #### New payload
 
-Gives you the option to create a new payload. Enter the name of the new payload in the dialog. Automaticly redirects you to the [payload editor](#payload-editor).
+Gives you the option to create a new payload. Enter the name of the new payload in the dialog. Automatically redirects you to the [payload editor](#payload-editor).
 
 #### Update firmware
 
-Clicking this button redirects to the [ElegantOTA update page](#firmware-update-page).
+The firmware and file system content versions are listed here
+
+Clicking the update button redirects to the [ElegantOTA update page](#firmware-update-page).
 
 ### Payload editor
 
