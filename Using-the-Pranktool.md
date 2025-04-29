@@ -21,14 +21,19 @@ You can also run a payload from the [Available payloads list](https://github.com
 2. if you got a **firmware_x.x.x.bin** (firmware.bin in earlier versions) file:
 
 2.1. Select *"firmware"* as [OTA Mode](https://github.com/tommyisfunny/Pranktool-v2/wiki/Software-describtion#firmware-update-page).
+
 2.2. Click on the [Select file button](https://github.com/tommyisfunny/Pranktool-v2/wiki/Software-describtion#firmware-update-page) and select your **firmware_x.x.x.bin** (firmware.bin in earlier versions) file
 
 2.3. Wait for the file to upload. The Pranktool will restart when the upload finished.
+
 2.4 You maybe need to [reconnect to the Pranktool](#how-to-access-the-configuration-website).
 
 3. if you got a **filesystem_x.x.x.bin** (littlefs.bin in earlier versions) file:
 
 3.1. Select *"LittleFS/SPIFFS"* as [OTA Mode](https://github.com/tommyisfunny/Pranktool-v2/wiki/Software-describtion#firmware-update-page).
+
 3.2. Click on the [Select file button](https://github.com/tommyisfunny/Pranktool-v2/wiki/Software-describtion#firmware-update-page) and select your **filesystem_x.x.x.bin** (littlefs.bin in earlier versions) file
+
 3.3. Wait for the file to upload. The Pranktool will restart when the upload finished.
+
 3.4 You maybe need to [reconnect to the Pranktool](#how-to-access-the-configuration-website).
